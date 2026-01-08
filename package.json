@@ -1,0 +1,25 @@
+{
+  "name": "inmobiliaria-vallejos",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Plataforma web para Inmobiliaria Vallejos",
+  "scripts": {
+    "dev:frontend": "pnpm --filter frontend dev",
+    "dev:backend": "pnpm --filter backend develop",
+    "build:frontend": "pnpm --filter frontend build",
+    "build:backend": "pnpm --filter backend build",
+    "preview:frontend": "pnpm --filter frontend preview"
+  },
+  "keywords": [
+    "inmobiliaria",
+    "astro",
+    "strapi",
+    "supabase"
+  ],
+  "author": "Inmobiliaria Vallejos",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=18.0.0",
+    "pnpm": ">=8.0.0"
+  }
+}
